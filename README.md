@@ -8,7 +8,6 @@ A creative photo filter that smears a layer of transparent aloe gel / liquid gla
 
 ## 预设效果 / Preset Gallery
 
-![预设切换 Preset switching](https://glaze.uyoungvision.cn/showcase/preset-switch.gif)
 
 | 凝露画框 Dew Frame | 流体油画 Fluid Oil |
 |---|---|
