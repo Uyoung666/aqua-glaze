@@ -6,6 +6,22 @@
 
 A creative photo filter that smears a layer of transparent aloe gel / liquid glass over your photo. Pure front-end, rendered locally — your photos never leave your device.
 
+## 预设效果 / Preset Gallery
+
+| 凝露画框 Dew Frame | 流体油画 Fluid Oil |
+|---|---|
+| ![凝露画框](https://glaze.uyoungvision.cn/showcase/dew-frame.jpg) | ![流体油画](https://glaze.uyoungvision.cn/showcase/fluid-oil.jpg) |
+
+| 琉璃倾泻 Glass Cascade | 半浸水境 Half-Submerged |
+|---|---|
+| ![琉璃倾泻](https://glaze.uyoungvision.cn/showcase/glass-cascade.jpg) | ![半浸水境](https://glaze.uyoungvision.cn/showcase/half-submerged.jpg) |
+
+原图对比 / Before & After：
+
+![凝露画框对比](https://glaze.uyoungvision.cn/showcase/dew-frame-compare.jpg)
+
+![半浸水境对比](https://glaze.uyoungvision.cn/showcase/half-submerged-compare.jpg)
+
 ## 功能 / Features
 
 - **5 套灵感预设**：凝露画框 / 流体油画 / 琉璃倾泻 / 半浸水境 / 自由手绘，一键出片，随机换纹
@@ -46,18 +62,3 @@ Want to recreate this look with AI image generation, or have an AI tune the para
 
 水釉 · AQUA GLAZE · Uyong
 
-## 预设效果 / Preset Gallery
-
-| 凝露画框 Dew Frame | 流体油画 Fluid Oil |
-|---|---|
-| ![凝露画框](https://glaze.uyoungvision.cn/showcase/dew-frame.jpg) | ![流体油画](https://glaze.uyoungvision.cn/showcase/fluid-oil.jpg) |
-
-| 琉璃倾泻 Glass Cascade | 半浸水境 Half-Submerged |
-|---|---|
-| ![琉璃倾泻](https://glaze.uyoungvision.cn/showcase/glass-cascade.jpg) | ![半浸水境](https://glaze.uyoungvision.cn/showcase/half-submerged.jpg) |
-
-原图对比 / Before & After：
-
-![凝露画框对比](https://glaze.uyoungvision.cn/showcase/dew-frame-compare.jpg)
-
-![半浸水境对比](https://glaze.uyoungvision.cn/showcase/half-submerged-compare.jpg)
