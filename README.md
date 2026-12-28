@@ -45,3 +45,19 @@ Want to recreate this look with AI image generation, or have an AI tune the para
 ## 署名 / Credit
 
 水釉 · AQUA GLAZE · Uyong
+
+## 预设效果 / Preset Gallery
+
+| 凝露画框 Dew Frame | 流体油画 Fluid Oil |
+|---|---|
+| ![凝露画框](https://glaze.uyoungvision.cn/showcase/dew-frame.jpg) | ![流体油画](https://glaze.uyoungvision.cn/showcase/fluid-oil.jpg) |
+
+| 琉璃倾泻 Glass Cascade | 半浸水境 Half-Submerged |
+|---|---|
+| ![琉璃倾泻](https://glaze.uyoungvision.cn/showcase/glass-cascade.jpg) | ![半浸水境](https://glaze.uyoungvision.cn/showcase/half-submerged.jpg) |
+
+原图对比 / Before & After：
+
+![凝露画框对比](https://glaze.uyoungvision.cn/showcase/dew-frame-compare.jpg)
+
+![半浸水境对比](https://glaze.uyoungvision.cn/showcase/half-submerged-compare.jpg)
