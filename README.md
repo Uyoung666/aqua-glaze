@@ -61,5 +61,5 @@ Want to recreate this look with AI image generation, or have an AI tune the para
 
 ## 署名 / Credit
 
-水釉 · AQUA GLAZE · Uyong
+水釉 · AQUA GLAZE · Uyoung
 

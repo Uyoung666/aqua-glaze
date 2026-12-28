@@ -72,4 +72,4 @@ keep the subject sharp, gel covering only the specified areas.
 ---
 
 在线体验 / Live demo: https://glaze.uyoungvision.cn
-水釉 · AQUA GLAZE · Uyong
+水釉 · AQUA GLAZE · Uyoung
