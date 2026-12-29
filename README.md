@@ -1,6 +1,10 @@
 # 水釉 · AQUA GLAZE
 
-**在线体验 / Live demo: https://glaze.uyoungvision.cn**
+**在线体验 / Live demo: https://go.uyoungvision.cn/gh**
+
+<img src="https://glaze.uyoungvision.cn/showcase/qr-gh.png" width="160" alt="扫码体验水釉 / Scan to try AQUA GLAZE">
+
+手机扫码直接玩 / Scan with your phone to try it
 
 把照片涂上一层透明厚芦荟胶 / 液态玻璃的创意滤镜工具。纯前端、本地渲染，照片不会上传到任何服务器。
 
