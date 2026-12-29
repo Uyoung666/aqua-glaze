@@ -66,4 +66,4 @@ Want to recreate this look with AI image generation, or have an AI tune the para
 
 ## 许可证 / License
 
-MIT © Uyoung — 随便用、改、商用，保留署名即可。
+MIT © Uyoung 
