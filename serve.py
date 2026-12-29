@@ -1,5 +1,5 @@
 import http.server, functools, gzip, os, json, hashlib, time, re, secrets, string
-ROOT='/opt/aqua-glaze'; SHARES=os.path.join(ROOT,'shares')
+ROOT=os.path.dirname(os.path.abspath(__file__)); SHARES=os.path.join(ROOT,'shares')
 os.makedirs(SHARES,exist_ok=True)
 MAX_CODE=65536; TTL=30*86400
 rate={}
